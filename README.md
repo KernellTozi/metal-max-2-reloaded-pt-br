@@ -1,5 +1,7 @@
 # Metal Max 2 Reloaded — Tradução PT-BR
 
+![Capa da tradução](imagens/capa.jpg)
+
 Tradução independente de **Metal Max 2: Reloaded** (Nintendo DS) para português brasileiro, feita diretamente do japonês.
 
 ## Download
@@ -13,6 +15,10 @@ Para jogar no Windows, baixe só o instalador, o arquivo `.exe` (15 MB).
 ## Imagens
 
 ![Tela de título, com o menu em português](imagens/01_titulo.png)
+
+![Menu principal](imagens/04_menu.png)
+
+![Equipamento e atributos](imagens/05_equipamento.png)
 
 ![Escolha do protagonista](imagens/03_classes.png)
 
