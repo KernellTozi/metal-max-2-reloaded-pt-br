@@ -1,0 +1,81 @@
+METAL MAX 2 RELOADED - TRADUÇÃO PT-BR v{versao}
+Kernell Tozi - 2026
+
+Esta tradução foi feita com inteligência artificial, diretamente do japonês
+para o português. Nenhum material ou tradução de outros projetos da
+comunidade foi usado.
+
+Este pacote NÃO contém o jogo. Você precisa da sua própria ROM japonesa
+original, sem nenhuma alteração.
+
+
+A ROM CERTA
+  Jogo ............ Metal Max 2 Reloaded (Nintendo DS, Japão), código TMXJ
+  Tamanho ......... {original_bytes} bytes
+  CRC32 ........... {original_crc32}
+  MD5 ............. {original_md5}
+  SHA-1 ........... {original_sha1}
+  SHA-256 ......... {original_sha256}
+
+  A ROM com a tradução em inglês da equipe Metal Dreamers não serve. A nossa
+  tradução foi feita sobre a versão japonesa, e a tradução em inglês é
+  propriedade da equipe Metal Dreamers.
+
+
+QUAL ARQUIVO BAIXAR
+  {exe}
+      para Windows: faz tudo sozinho. É o recomendado
+  {bps}
+  {xdelta}
+      para outros sistemas, ou para quem prefere outro aplicador
+  {fonte}
+      código do instalador; não é preciso para jogar
+
+
+INSTALADOR (Windows de 64 bits)
+  1. Abra o instalador e escolha a sua ROM japonesa. Ele confere se é a certa.
+  2. Escolha a pasta e um dos modos:
+     - Instalação completa: baixa o emulador melonDS da página oficial (19 MB),
+       configura e cria um atalho na área de trabalho.
+     - Apenas o jogo traduzido (.nds): funciona sem internet.
+  A sua ROM não é alterada: o jogo traduzido sai numa pasta nova.
+  O Windows pode avisar que o programa não é conhecido, porque ele não tem
+  assinatura digital paga. Compare o SHA-256 com o do arquivo SHA256.txt.
+
+
+PARA ATUALIZAR DE UMA VERSÃO ANTERIOR
+  Com o instalador: clique em Atualizar o jogo instalado, escolha a sua ROM
+  japonesa e a pasta onde o jogo está, e clique em Atualizar. O save, o melonDS
+  e o atalho ficam como estão.
+  Com o patch manual: aplique a versão nova na ROM japonesa original, e não no
+  jogo já traduzido, e dê ao jogo novo o mesmo nome do antigo.
+  Guarde uma cópia do arquivo .sav antes.
+
+
+PATCH MANUAL (outros sistemas)
+  Use só um dos dois arquivos, sempre sobre a ROM japonesa original:
+  {bps}
+      em um aplicador de BPS, como o Flips
+  {xdelta}
+      em um aplicador de xdelta, como o xdelta3 ou o Delta Patcher
+
+
+O RESULTADO CERTO
+  Tamanho ......... {traduzida_bytes} bytes
+  CRC32 ........... {traduzida_crc32}
+  SHA-256 ......... {traduzida_sha256}
+
+
+BOM SABER
+  - O jogo abriu e foi testado no emulador melonDS.
+  - Guarde uma cópia dos seus saves antes de trocar de versão.
+  - Marcas, logotipos e alguns letreiros do cenário ficaram como no original.
+
+
+Tradução sem fins lucrativos, feita por fã. Metal Max 2 Reloaded pertence
+aos seus donos. Não venda este pacote nem o distribua junto com a ROM.
+Ferramentas: kit metal-max-2-reloaded-text-localization (Kernell Tozi) e melonDS.
+Conheça e apoie também os trabalhos de tradutores humanos da comunidade
+Metal Max.
+
+Boa diversão!

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+/instalador/.venv/
+/instalador/build/
+/instalador/dist/
+*.nds
+*.sav
+*.bps
+*.xdelta
+*.exe
