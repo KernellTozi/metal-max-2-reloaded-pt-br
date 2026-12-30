@@ -579,7 +579,8 @@ class PublishedTests(unittest.TestCase):
 
     def test_package_version_is_known_and_has_news(self):
         self.assertEqual(next(iter(NEWS)), gui.VERSION)
-        self.assertEqual(sorted(core.RELEASES.values()), sorted(NEWS))
+        # com data: arquivo trocado sem mudar o número
+        self.assertEqual(sorted(r for r in core.RELEASES.values() if ' ' not in r), sorted(NEWS))
         path = ROOT.parent / '09_DISTRIBUICAO/instalador/manifesto.json'
         if not path.is_file():
             self.skipTest('sem pacote')

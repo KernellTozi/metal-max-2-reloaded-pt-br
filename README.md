@@ -79,7 +79,7 @@ Na [página de download](https://github.com/KernellTozi/metal-max-2-reloaded-pt-
 - `.bps`, com um aplicador de BPS, como o Flips.
 - `.xdelta`, com o xdelta3 ou o Delta Patcher.
 
-O resultado certo tem 67.223.672 bytes e SHA-256 `5030aaa8141c6a71e5ef400698d018fd604f9a2423358f26df5a0cce0c82bb8e`.
+O resultado certo tem 67.223.672 bytes e SHA-256 `9a4d92eb3f20d58f29aae080def1f3501c45a52e48c05740121ef1d199847057`.
 
 ## Bom saber
 

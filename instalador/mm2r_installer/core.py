@@ -21,7 +21,8 @@ EXTENSIONS = ('.nds',)
 GAME_CODE = b'TMXJ'
 MAX_SIZE = 256 << 20                                         # maior que qualquer cartucho do console: não vale a pena ler
 RELEASES = {                                                 # jogos já publicados -> versão da tradução; a atual também entra
-    '5030aaa8141c6a71e5ef400698d018fd604f9a2423358f26df5a0cce0c82bb8e': '1.0.0',
+    '5030aaa8141c6a71e5ef400698d018fd604f9a2423358f26df5a0cce0c82bb8e': '1.0.0 (28/12/2026)',    # nomes grandes demais no teletransporte; trocada sem mudar o número
+    '9a4d92eb3f20d58f29aae080def1f3501c45a52e48c05740121ef1d199847057': '1.0.0',
 }
 CURRENT, UNKNOWN, UNREADABLE = 'atual', 'desconhecido', 'ilegível'    # respostas de inspect(), além do número de uma versão anterior
 METAL_DREAMERS = {                                           # tradução inglesa da equipe Metal Dreamers, 69.011.968 bytes

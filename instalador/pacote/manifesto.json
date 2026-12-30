@@ -9,14 +9,14 @@
  },
  "traduzida": {
   "bytes": 67223672,
-  "sha256": "5030aaa8141c6a71e5ef400698d018fd604f9a2423358f26df5a0cce0c82bb8e",
-  "crc32": "D3CAF715"
+  "sha256": "9a4d92eb3f20d58f29aae080def1f3501c45a52e48c05740121ef1d199847057",
+  "crc32": "634892C2"
  },
  "patch": {
   "nome": "MetalMax2R_PTBR_v1.0.0.bps",
   "formato": "BPS",
-  "bytes": 4139730,
-  "sha256": "a106ae51ae8c8f4408aba3768ec8879818210e82315d2f56a5da12c5ad6f6b3c"
+  "bytes": 4139505,
+  "sha256": "1d52f6cf5140aa3bf91d799506a758895d364aade84667ff6b4f0e5f6d09376d"
  },
  "acompanham": [
   "LEIA-ME.txt",
